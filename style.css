@@ -1,0 +1,619 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #FCBCBC;
+    font-size: 20px;
+    padding: 10px 40px;
+    font-family: sans-serif;
+}
+header>logo{
+    color: #2C0A56;
+    font-weight: bold;
+}
+header>logo::first-letter{
+    font-size: 30px;
+    font-weight: bold;
+}
+header>nav>ol{
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+
+}
+
+.btn1{
+    border: 2px solid #2C0A56;
+    padding: 20px 40px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.btn1:hover{
+    background-color: #EEECFB;
+    border: 2px solid #692FAA;
+}
+
+.btn2{
+    border: none;
+    padding: 20px 40px;
+    border-radius: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    background: radial-gradient(#0a5a2b,#359D68 );
+    color: white;
+
+}
+.btn2:hover{
+      background: radial-gradient(#359D68,#0a5a2b);
+}
+
+
+
+.continer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 60px;
+}
+.content{
+    width: 500px;
+    height: 300px;
+    margin: 50px 10px 0px 50px;
+    padding: 20px;
+
+}
+.content>div>h1{
+    color: #2C0A56;
+    padding-bottom: 20px;
+}
+.content>div>p{
+    color: #505050;
+    font-size: 20px;
+    padding-bottom: 30px;
+}
+.btn{
+    display: flex;
+    gap: 20px;
+}
+
+
+.btn01{
+    border: 2px solid #2C0A56;
+    padding: 20px 40px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: bold;
+    display: flex;
+    gap: 6px;
+    color: white;
+    background-color: #3AB177;
+    border: none;
+}
+
+.btn01:hover{
+    border: 2px solid #2C0A56;
+    color: #2C0A56;
+    background-color: white;
+}
+
+.btn02{
+    border: 2px solid #3AB177;
+    padding: 20px 40px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: bold;
+    display: flex;
+    gap: 6px;
+    color: #3AB177;
+
+}
+
+.btn02:hover{
+    border: 2px solid #2C0A56;
+}
+
+.features-section {
+    padding: 60px 20px;
+    font-family: sans-serif;
+}
+
+/* Heading and short underline */
+.section-title {
+    text-align: center;
+    color: #2C0A56;
+    font-size: 32px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #2C0A56;
+    margin: 25px auto 50px;
+    border-radius: 2px;
+}
+
+/* Center the 3 cards in a row */
+.container01 {
+    display: flex;
+    justify-content: center;
+    align-items: stretch; /* Makes all cards equal height */
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Card Styling */
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #EAE6F8;
+    border-radius: 16px;
+    padding: 40px 30px;
+    text-align: center;
+    flex: 1; /* Makes all 3 cards equal width */
+    box-shadow: 0 10px 25px rgba(44, 10, 86, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Optional hover lift (like the first card in your screenshot) */
+.card:hover {
+    box-shadow: 0 30px 30px rgba(44, 10, 86, 0.15);
+}
+
+/* Dark purple circle behind the white icon */
+.icon-circle {
+    width: 65px;
+    height: 65px;
+    background-color: #2C0A56;
+    color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    margin: 0 auto 25px;
+}
+
+.card h2 {
+    color: #2C0A56;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+.features-section01 {
+    padding: 60px 20px;
+    font-family: sans-serif;
+}
+
+/* Heading and short underline */
+.section-title01 {
+    text-align: center;
+    color: #2C0A56;
+    font-size: 32px;
+}
+
+.section-title01::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #2C0A56;
+    margin: 25px auto 50px;
+    border-radius: 2px;
+}
+
+/* Center the 3 cards in a row */
+.container02 {
+    display: flex;
+    justify-content: center;
+    align-items: stretch; /* Makes all cards equal height */
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Card Styling */
+.card01 {
+    background-color: #FFFFFF;
+    border: 1px solid #EAE6F8;
+    border-radius: 16px;
+    padding: 40px 30px;
+    text-align: center;
+    flex: 1; /* Makes all 3 cards equal width */
+    box-shadow: 0 10px 25px rgba(44, 10, 86, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Optional hover lift (like the first card in your screenshot) */
+.card01:hover {
+    box-shadow: 0 30px 30px rgba(44, 10, 86, 0.15);
+}
+
+/* Dark purple circle behind the white icon */
+.icon-circle01 {
+    width: 65px;
+    height: 65px;
+    background-color: #3AB177;
+    color: #FFFFFF;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    margin: 0 auto 25px;
+}
+
+.card01 h2 {
+    color: #2C0A56;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.card01 p {
+    color: #555555;
+    font-size: 15px;
+    line-height: 1.6;
+}
+.butt{
+    font-size: 30px;
+    margin-top: 30px;
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-align: center;
+    background: radial-gradient(#2b1644,#15022c );
+    color: white;
+    background:
+}
+
+.butt:hover{
+    transition: 1s ease 0s;
+    transform: scale(1.2);
+    margin-bottom: 50px;
+}
+
+.one{
+    margin-top: 90px;
+    text-align: center;
+    color: #15022c;
+
+}
+
+.one::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #2C0A56;
+    margin: 25px auto 80px;
+    border-radius: 2px;
+}
+
+.section-code {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.continer03 {
+    border: 1px solid #E9E6F9;
+    border-radius: 30px;
+    width: 600px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    margin: 50px;
+    margin-top: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.continer03 > p {
+    text-align: center;
+    padding: 0 50px;
+    color: #3AB177;
+}
+
+.continer03 .fa-laptop-code {
+    font-size: 80px;
+}
+
+.continer03>h2{
+    color: #15022c;
+}
+
+.two{
+    background-color: black;
+    color: white;
+    padding: 10px 40px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: start;
+}
+
+.butto{
+    border: none;
+    border-radius: 20px;
+    background-color: #5E299B;
+    padding: 10px 20px;
+    color: white;
+    font-size: 20px;
+}
+.box1{
+    border: 2px solid #EAEAEA;
+    width: 600px;
+    height: 400px;
+    border-radius: 10px;
+}
+.box1>img{
+    width: 200px;
+    height: 200px;
+}
+
+.bef::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #2C0A56;
+    margin: 25px auto 50px;
+    border-radius: 2px;
+}
+
+.box1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+
+}
+.box1>h3{
+    background-color: red;
+    padding: 2px 5px;
+    border-radius: 50px;
+    font-size: 15px;
+}
+.button09{
+    color: #15022c;
+    background-color: white;
+    border: 2px solid grey;
+    border-radius: 30px;
+    padding: 10px 30px  ;
+    display: flex;
+    gap: 10px;
+}
+.button09:hover{
+    box-shadow: 0 30px 40px rgba(44, 10, 86, 0.08);
+    transition: 1s ease 0s;
+    transform: scale(1.1);
+}
+
+.container03{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 50px 200px;
+    
+}
+
+.cal{
+    color: #15022c;
+    width: 700px;
+    height: 80px;
+}
+.par{
+    color: #995B50;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.main01{
+    display: flex;
+    gap: 80px;
+    justify-content: start;
+    padding-bottom: 20px;
+
+}
+
+.c01{
+    border: 1px solid #E6E7E8;
+    width: 200px;
+    height: 120px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    padding-left: 20px;
+}
+
+.c01>h1{
+    color: #15022c;
+}
+.c01>p{
+    color: #0a5a2b;
+}
+
+
+.skills-list{
+    display: flex;
+    font-size: 15px;
+    gap: 10px;
+    margin-top: 20px;
+}
+.skill-pill{
+    background-color: #CF7222;
+    padding: 5px 10px;
+    border: 1px solid black;
+    border-radius: 40px;
+}
+
+.threecon{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.bu{
+    display: flex;
+    font-size: 30px;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+    margin-top: -30px;
+    margin-bottom: 60px;
+
+}
+.bu>button{
+    padding: 15px 30px;
+    border-radius: 15px;
+    display: flex;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.bu1{
+    color: white;
+    background-color: #15022c;
+}
+
+.bu2{
+    color: #15022c;
+    background-color: white;
+}
+
+.container04{
+    background-color: #15022c;
+    color: white;
+    display: flex;
+    width: auto;
+    height: 500px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.div01{
+    height: 500px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: start;
+    justify-content: center;
+
+}
+
+.div02{
+    height: 500px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+
+}
+.lis{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    
+    list-style-type: none;
+}
+
+.div03{
+    height: 500px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: start;
+    justify-content: center;
+
+}
+
+.div04{
+    height: 500px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: start;
+    justify-content: center;
+
+}
+
+.email{
+    display: flex;
+    gap: 20px;
+}
+
+.bo{
+    font-size: 15px;
+    padding: 10px 20px;
+    border-radius: 50px;
+    background-color: #616161;
+    border: none;
+}
+
+.sub{
+    border-radius: 10px;
+    padding: 10px 20px;
+    background-color: #0a5a2b;
+    border: none;
+    color: white;
+
+}
+
+.conti{
+    display: flex;
+    background-color: #15022c;
+    color: white;
+    flex-direction: column;
+    
+
+}
+
+.pag{
+    padding: 60px;
+}
+
+
+.o{
+    display: none;
+}
+
+@media (max-width:900px){
+    .links{
+        display: none;
+    }
+    .o{
+        display:block;
+    }
+
+}
+
+
